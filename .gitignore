@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Selenium Chrome profile (contains login cookies / session — never commit)
+.chrome_profile/
+
+# Scraped data (may contain PII: real emails, LinkedIn URLs)
+*.xlsx
+~$*.xlsx
+
+# Debug DOM dumps
+*.html
+ef.txt
+view-source_*
+
+# Screenshots from development
+image.png
+linkedin.png
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
